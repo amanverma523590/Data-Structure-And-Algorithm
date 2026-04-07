@@ -11,4 +11,3 @@ int main(){
    }
    cout<<"The factorial of : " <<n <<" "<<"is" <<" "<<fact;
     return 0;
-}
